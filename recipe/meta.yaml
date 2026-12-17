@@ -3,7 +3,7 @@
 
 package:
   name: r-ensmodelvis
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 48581fff58a49f681cf5d067d8bed234411fcca6444119bd3c0769b4d86c54fa
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
